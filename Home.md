@@ -6,8 +6,11 @@ ubuntu 18.04 | php7.2 | laravel 5.8
 2. composer install
 3. install RabbitMQ (https://computingforgeeks.com/how-to-install-latest-rabbitmq-server-on-ubuntu-18-04-lts/)
 4. create database named `qms`
-5. run worker with `php artisan rabbit-worker` (Console/Commands/RabbitWorker.php) 
-6. Job responsible for sending messages to RabbitMQ (Jobs/SendMessage.php)
+5. run `php artisan migrate`
+6. run `php artisan db:seed`
+7. run `php artisan db:seed --class=CustomersTableSeeder`. This will start Stored Procedure which will insert 30.000 test customers. it will take some time((.
+8. run `composer install`
+
 ## Home page
 
 On the left side you can see Customer filters and message group creation section
