@@ -3,9 +3,9 @@
 ubuntu 18.04 | php7.2 | laravel 5.8
 
 1. sudo apt install php<your-version>-bcmath 
-2. composer install
-3. install RabbitMQ (https://computingforgeeks.com/how-to-install-latest-rabbitmq-server-on-ubuntu-18-04-lts/)
-4. create database named `qms`
+2. install RabbitMQ (https://computingforgeeks.com/how-to-install-latest-rabbitmq-server-on-ubuntu-18-04-lts/)
+3. create database named `qms`
+4. create `.env` file and copy `.env.example` to `.env`
 5. run `php artisan migrate`
 6. run `php artisan db:seed`
 7. run `php artisan db:seed --class=CustomersTableSeeder`. This will start Stored Procedure which will insert 30.000 test customers. it will take some time((.
